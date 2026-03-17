@@ -1,0 +1,16 @@
+[package]
+name = "rust-changelog-api"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+worker = "0.5"
+worker-macros = "0.5"
+axum = { version = "0.7", default-features = false, features = ["json", "query"] }
+tower-service = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+console_error_panic_hook = "0.1"
