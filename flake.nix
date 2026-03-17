@@ -32,7 +32,7 @@
             pkgs.wasm-pack
             pkgs.wasm-bindgen-cli
             pkgs.nodePackages.wrangler
-            pkgs.nodejs_22
+            pkgs.nodejs
             pkgs.cargo-generate
             pkgs.pkg-config
             pkgs.openssl
