@@ -1,0 +1,14 @@
+# Nix
+result
+
+# Rust
+target/
+
+# Node
+node_modules/
+
+# Wrangler
+.wrangler/
+
+# OS
+.DS_Store
